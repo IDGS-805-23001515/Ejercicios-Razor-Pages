@@ -1,0 +1,53 @@
+﻿@page
+@model PracticaRazor.Pages.BinomioModel
+@{
+    ViewData["Title"] = "Teorema del Binomio";
+}
+
+<div class="container mt-4">
+    <div class="p-5 mb-4 bg-light rounded-3 shadow-sm">
+        <h1 class="display-5 fw-bold text-warning">Programa 3: Teorema de Expansión Binomial</h1>
+        <p class="col-md-8 fs-4">Evalúa expresiones de la forma (ax + by)<sup>n</sup> de manera directa y desglosada.</p>
+    </div>
+
+    <form method="post" class="p-4 border rounded bg-white shadow-sm mb-4">
+        <div class="row">
+            <div class="col-md-3 mb-3"><label asp-for="A" class="form-label fw-bold">Coeficiente a:</label><input asp-for="A" type="number" step="any" class="form-control" required /></div>
+            <div class="col-md-3 mb-3"><label asp-for="X" class="form-label fw-bold">Variable x:</label><input asp-for="X" type="number" step="any" class="form-control" required /></div>
+            <div class="col-md-3 mb-3"><label asp-for="B" class="form-label fw-bold">Coeficiente b:</label><input asp-for="B" type="number" step="any" class="form-control" required /></div>
+            <div class="col-md-3 mb-3"><label asp-for="Y" class="form-label fw-bold">Variable y:</label><input asp-for="Y" type="number" step="any" class="form-control" required /></div>
+        </div>
+        <div class="row align-items-end">
+            <div class="col-md-6 mb-3">
+                <label asp-for="N" class="form-label fw-bold">Potencia (n):</label>
+                <input asp-for="N" type="number" min="0" max="15" class="form-control" placeholder="Ej: 3" required />
+            </div>
+            <div class="col-md-6 mb-3">
+                <button type="submit" class="btn btn-warning w-100 text-white fs-5 fw-bold">Calcular Operaciones</button>
+            </div>
+        </div>
+    </form>
+
+    @if (Model.ResultadoDirecto.HasValue)
+    {
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <div class="card border-warning h-100 shadow-sm">
+                    <div class="card-header bg-warning text-white fs-5">Totales Comparativos</div>
+                    <div class="card-body fs-5">
+                        <p><strong>Fórmula Directa:</strong> <span class="text-success fw-bold">@Model.ResultadoDirecto.Value.ToString("N4")</span></p>
+                        <p><strong>Sumatoria del Desarrollo:</strong> <span class="text-success fw-bold">@Model.ResultadoExpandido.Value.ToString("N4")</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="card border-secondary h-100 shadow-sm">
+                    <div class="card-header bg-secondary text-white fs-5">Desglose de cada Término</div>
+                    <div class="card-body font-monospace bg-light fs-6" style="max-height: 250px; overflow-y: auto;">
+                        @Html.Raw(Model.DesarrolloHtml)
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

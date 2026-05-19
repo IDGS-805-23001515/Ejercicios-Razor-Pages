@@ -1,0 +1,51 @@
+﻿@page
+@model PracticaRazor.Pages.CesarModel
+@{
+    ViewData["Title"] = "Cifrado César";
+}
+
+<div class="container mt-4">
+    <div class="p-5 mb-4 bg-light rounded-3 shadow-sm">
+        <h1 class="display-5 fw-bold text-success">Programa 2: Algoritmo de Cifrado César</h1>
+        <p class="col-md-8 fs-4">Protege tus mensajes rotando el abecedario. Conserva mayúsculas, minúsculas y espacios.</p>
+    </div>
+
+    <div class="row">
+        <div class="col-md-5">
+            <form method="post" class="p-4 border rounded bg-white shadow-sm">
+                <div class="mb-3">
+                    <label asp-for="Mensaje" class="form-label fw-bold">Texto:</label>
+                    <input asp-for="Mensaje" type="text" class="form-control" placeholder="Ej: Hola Mundo" required />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Desplazamiento" class="form-label fw-bold">Desplazamiento (Clave):</label>
+                    <input asp-for="Desplazamiento" type="number" min="1" class="form-control" value="3" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold d-block">Acción:</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" asp-for="Accion" value="Cifrar" id="cifrar" checked />
+                        <label class="form-check-label" for="cifrar">Cifrar</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" asp-for="Accion" value="Descifrar" id="descifrar" />
+                        <label class="form-check-label" for="descifrar">Descifrar</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-success w-100 fs-5">Procesar</button>
+            </form>
+        </div>
+
+        <div class="col-md-7">
+            @if (!string.IsNullOrEmpty(Model.Resultado))
+            {
+                <div class="card border-success shadow-sm h-100">
+                    <div class="card-header bg-success text-white fs-5 py-3">Texto Procesado (@Model.Accion)</div>
+                    <div class="card-body d-flex flex-column justify-content-center bg-dark text-white rounded-bottom">
+                        <p class="fs-3 text-center font-monospace text-warning m-0 px-3" style="white-space: pre-wrap;">@Model.Resultado</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,70 @@
+﻿@page
+@model PracticaRazor.Pages.ArreglosModel
+@{
+    ViewData["Title"] = "Análisis Estadístico";
+}
+
+<div class="container mt-4">
+    <div class="p-5 mb-4 bg-light rounded-3 shadow-sm">
+        <h1 class="display-5 fw-bold text-info">Programa 4: Métricas del Vector Aleatorio</h1>
+        <p class="col-md-8 fs-4">Análisis estocástico sin entradas de formulario. Se computa al vuelo.</p>
+    </div>
+
+    <form method="post" class="mb-4 text-center">
+        <button type="submit" class="btn btn-info text-white btn-lg px-5 shadow-sm fw-bold">Regenerar Arreglo</button>
+    </form>
+
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-dark text-white fs-5">Datos del Arreglo Generado</div>
+        <div class="card-body">
+            <h6 class="fw-bold text-muted">Arreglo Original:</h6>
+            <div class="table-responsive">
+                <table class="table table-bordered text-center align-middle bg-light">
+                    <tr class="fs-5">
+                        @foreach (var v in Model.Original)
+                        {
+                            <td class="p-3" style="min-width: 50px;">@v</td>
+                        }
+                    </tr>
+                </table>
+            </div>
+
+            <h6 class="fw-bold text-muted mt-3">Arreglo Ordenado (para Mediana):</h6>
+            <div class="table-responsive">
+                <table class="table table-bordered text-center align-middle bg-info bg-opacity-10">
+                    <tr class="fs-5 fw-bold">
+                        @foreach (var v in Model.Ordenado)
+                        {
+                            <td class="p-3" style="min-width: 50px;">@v</td>
+                        }
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow-sm border-info">
+                <div class="card-header bg-info text-white fs-5">Métricas de Tendencia Central</div>
+                <div class="card-body fs-5">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><strong>Suma Total:</strong> @Model.Suma</li>
+                        <li class="list-group-item"><strong>Media Aritmética (Promedio):</strong> @Model.Promedio.ToString("F2")</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow-sm border-secondary">
+                <div class="card-header bg-secondary text-white fs-5">Distribución de Frecuencias</div>
+                <div class="card-body fs-5">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><strong>Mediana:</strong> @Model.Mediana.ToString("F1") <small class="text-muted">(Centro: @Model.Ordenado[9] y @Model.Ordenado[10])</small></li>
+                        <li class="list-group-item"><strong>Moda:</strong> @Model.Moda</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

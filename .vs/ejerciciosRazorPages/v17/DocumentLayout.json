@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\arreglos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\arreglos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\cesar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\cesar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\imc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\imc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\arreglos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\arreglos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\binomio.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\binomio.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\binomio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\binomio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\cesar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\cesar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|c:\\users\\user\\downloads\\ejerciciosrazorpages\\ejerciciosrazorpages\\pages\\imc.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77395571-59EB-4421-83B6-0FE5AE4DC3B7}|ejerciciosRazorPages\\ejerciciosRazorPages.csproj|solutionrelative:ejerciciosrazorpages\\pages\\imc.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1020441593:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:39:39.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:39:23.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:39:21.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:38:50.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Arreglos.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Arreglos.cshtml.cs",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Arreglos.cshtml.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Arreglos.cshtml.cs",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Arreglos.cshtml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:38:38.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Arreglos.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Arreglos.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Arreglos.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Arreglos.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Arreglos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:38:20.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Binomio.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Binomio.cshtml.cs",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Binomio.cshtml.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Binomio.cshtml.cs",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Binomio.cshtml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:37:54.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Binomio.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Binomio.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Binomio.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Binomio.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Binomio.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwDQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:37:38.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cesar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Cesar.cshtml.cs",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Cesar.cshtml.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Cesar.cshtml.cs",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Cesar.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:37:00.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cesar.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Cesar.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Cesar.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Cesar.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Cesar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:36:39.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Imc.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Imc.cshtml.cs",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Imc.cshtml.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Imc.cshtml.cs",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Imc.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:35:25.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Imc.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Imc.cshtml",
+              "RelativeDocumentMoniker": "ejerciciosRazorPages\\Pages\\Imc.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\ejerciciosRazorPages\\ejerciciosRazorPages\\Pages\\Imc.cshtml",
+              "RelativeToolTip": "ejerciciosRazorPages\\Pages\\Imc.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T04:35:18.074Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
